@@ -8,3 +8,5 @@ dfs
 4
 5
 dfdffdfadfsfasdf
+
+나 이제 알겠음!! commit 먼저하고 
